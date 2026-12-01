@@ -102,5 +102,13 @@
     "excerpt": "Traceability is no longer optional in modern Indian manufacturing — regulators, OEMs, and end customers all demand it. Laser marking QR codes and barcodes directly onto metal parts delivers permanent, scannable identification that survives heat, chemicals, and decades of use. This guide explains how the technology works, what it costs, and how to choose the right system for your plant.",
     "date": "2026-11-30",
     "read_time": 7
+  },
+  {
+    "slug": "laser-welding-thin-sheet-metal",
+    "title": "Laser Welding for Thin Sheet Metal: Why Traditional Methods Fall Short",
+    "category": "laser-welding",
+    "excerpt": "Thin sheet metal welding is one of the most demanding challenges in precision manufacturing. Traditional methods like TIG and MIG consistently produce warping, burn-through, and rework costs that eat into margins. This post explains why laser welding is becoming the preferred solution across Indian automotive, fabrication, and food equipment plants.",
+    "date": "2026-12-01",
+    "read_time": 7
   }
 ]
