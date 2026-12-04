@@ -23,7 +23,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install anthropic && npm install -g netlify-cli
+        run: pip install anthropic
 
       - name: Generate blog post
         run: python scripts/generate_post.py
@@ -38,7 +38,3 @@ jobs:
           git diff --staged --quiet || git commit -m "Blog: Add new post"
           git push
 
-      - name: Deploy to Netlify (direct file upload, no build minutes)
-        run: netlify deploy --prod --dir . --site ${{ secrets.NETLIFY_SITE_ID }}
-        env:
-          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
