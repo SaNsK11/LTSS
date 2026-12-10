@@ -246,5 +246,13 @@
     "excerpt": "Traceability is no longer optional for Indian manufacturers — it is a compliance requirement enforced by ISO standards and BIS regulations. Laser marking offers a permanent, tamper-proof solution that holds up across the full product lifecycle. This guide explains what plant and production managers need to know before making a decision.",
     "date": "2026-12-09",
     "read_time": 7
+  },
+  {
+    "slug": "laser-cutting-plasma-waterjet-tolerances",
+    "title": "Sheet Metal Cutting Tolerances: Laser vs Plasma vs Waterjet",
+    "category": "laser-cutting",
+    "excerpt": "Choosing the wrong cutting process can cost you rework, material waste, and delivery delays. This guide breaks down the real-world tolerances of laser, plasma, and waterjet cutting to help Indian production managers and engineers make an informed decision for their specific application.",
+    "date": "2026-12-10",
+    "read_time": 6
   }
 ]
